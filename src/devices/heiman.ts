@@ -4141,8 +4141,10 @@ export const definitions: DefinitionWithExtend[] = [
             );
         },
         exposes: [],
-        extend: [
+        
+    },extend: [
             m.battery(),
+            m.voltage(),
             m.identify(),
             m.temperature(),
             m.iasZoneAlarm({zoneType: "smoke", zoneAttributes: ["alarm_1", "battery_low", "test"]}),
@@ -4164,7 +4166,6 @@ export const definitions: DefinitionWithExtend[] = [
             heimanExtend.rebootedCount(),
         ],
         ota: true,
-    },
     {
         zigbeeModel: ["S1-TL", "S1-E"],
         model: "S1-E",
